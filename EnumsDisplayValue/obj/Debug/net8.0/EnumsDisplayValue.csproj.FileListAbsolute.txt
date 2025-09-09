@@ -1,0 +1,16 @@
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/bin/Debug/net8.0/EnumsDisplayValue
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/bin/Debug/net8.0/EnumsDisplayValue.deps.json
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/bin/Debug/net8.0/EnumsDisplayValue.runtimeconfig.json
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/bin/Debug/net8.0/EnumsDisplayValue.dll
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/bin/Debug/net8.0/EnumsDisplayValue.pdb
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/EnumsDisplayValue.SupplementsTypes.resources
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/EnumsDisplayValue.csproj.GenerateResource.cache
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/EnumsDisplayValue.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/EnumsDisplayValue.AssemblyInfoInputs.cache
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/EnumsDisplayValue.AssemblyInfo.cs
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/EnumsDisplayValue.csproj.CoreCompileInputs.cache
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/EnumsDisplayValue.dll
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/refint/EnumsDisplayValue.dll
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/EnumsDisplayValue.pdb
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/EnumsDisplayValue.genruntimeconfig.cache
+/Users/lucas/RiderProjects/EnumsDisplayValue/EnumsDisplayValue/obj/Debug/net8.0/ref/EnumsDisplayValue.dll
